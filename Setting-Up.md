@@ -1,7 +1,8 @@
 ## 1. Components:
 	
 - Photodiode
-- Screen for stimulation		
+- Screen for stimulation
+- DMD Projector or a second screen		
 - LPT parallel port card
 - PC with a good GPU
 - standard PC station peripherals
@@ -9,7 +10,7 @@
 
 
 ## 2. Software
-- MATLAB 2019b or earlier (GUI crashes on 2020 at the moment)
+- MATLAB (see [this page](https://github.com/EvolutionaryNeuralCodingLab/visual-stimulation-gui/wiki/MATLAB-Release-dependencies) for version considerations)
 
 - Mex-File Utility for Fast MATLAB Port I_O (64-bit)
 
